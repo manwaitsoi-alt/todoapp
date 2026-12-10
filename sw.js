@@ -1,6 +1,6 @@
 // Service worker: caches the app shell so the app opens offline once installed.
 // Bump CACHE when index.html or other shell files change so users get the update.
-var CACHE = "todo-shell-v2";
+var CACHE = "todo-shell-v3";
 var SHELL = [
   "./",
   "index.html",
