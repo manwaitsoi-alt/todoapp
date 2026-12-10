@@ -69,7 +69,8 @@
   header { margin-bottom: 24px; position: relative; }
   .hdr-tools { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; margin-bottom: 14px; }
   .hdr-tools .seg { margin-top: 0; }
-  header h1 { margin: 0; font-size: 32px; letter-spacing: -.02em; }
+  header h1 { margin: 0; display: flex; align-items: center; gap: 12px; font-size: 32px; letter-spacing: -.02em; }
+  header .logo { width: 1.1em; height: 1.1em; flex: none; filter: drop-shadow(0 2px 6px rgba(31,169,113,.35)); }
   header p { margin: 4px 0 0; color: var(--muted); }
 
   .progress {
@@ -337,7 +338,7 @@
       <div class="seg view" id="layoutSeg" role="group" aria-label="View size"></div>
       <div class="seg view" id="themeSeg" role="group" aria-label="Theme"></div>
     </div>
-    <h1>My Tasks</h1>
+    <h1><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="var(--accent)"/><path d="M143 266l78 78 150-168" fill="none" stroke="#fff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></svg>My Tasks</h1>
     <p id="today"></p>
     <div class="progress" aria-hidden="true"><div id="bar"></div></div>
     <div class="progress-label" id="plabel"></div>
